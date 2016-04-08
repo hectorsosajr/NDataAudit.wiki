@@ -22,14 +22,14 @@ The audit files are just standard XML.
         * password
 
 **test** - Holds the testing information that will be used against the data from the query or stored procedure.  
-    * column 
-    * criteria 
-    * operator 
-    * testreturnedrows 
-    * failiftrue 
-    * usecriteria 
-    * rowcount 
-    * instructions 
-    * includedetailinemail 
-    * reportTemplate 
-    * testrunon 
+* column  
+* criteria  
+* operator  
+* testreturnedrows  
+* failiftrue  
+* usecriteria  
+* rowcount  
+* instructions  
+* includedetailinemail  
+* reportTemplate  
+* testrunon  
