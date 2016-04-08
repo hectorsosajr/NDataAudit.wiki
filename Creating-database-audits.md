@@ -21,7 +21,7 @@ The audit files are just standard XML.
         * username
         * password
 
-**test**  
+**test** - Holds the testing information that will be used against the data from the query or stored procedure.  
     * column 
     * criteria 
     * operator 
