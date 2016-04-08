@@ -20,15 +20,16 @@ The audit files are just standard XML.
     * smtpcredentials
         * username
         * password
-**test**
-    * column
-    * criteria
-    * operator
-    * testreturnedrows
-    * failiftrue
-    * usecriteria
-    * rowcount
-    * instructions
-    * includedetailinemail
-    * reportTemplate
-    * testrunon
+
+**test**  
+    * column 
+    * criteria 
+    * operator 
+    * testreturnedrows 
+    * failiftrue 
+    * usecriteria 
+    * rowcount 
+    * instructions 
+    * includedetailinemail 
+    * reportTemplate 
+    * testrunon 
