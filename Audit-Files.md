@@ -1,6 +1,3 @@
-
-# Audit Files
-
 The audit files are just standard XML.
 
 **auditgroup** - Root node in file  
